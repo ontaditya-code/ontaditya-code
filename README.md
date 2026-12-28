@@ -12,7 +12,7 @@ A network intrusion detector in Python. My first version raised far too many fal
 
 ### [PageSense](https://github.com/ontaditya-code/pagesense)
 
-A screen reader can read a textbook page, but it cannot see the diagram. PageSense describes the whole page for visually impaired students, in English or Hindi, and reads it aloud. **[Try the demo](https://ontaditya-code.github.io/pagesense/)**
+A screen reader can read a textbook page, but it cannot see the diagram. PageSense describes the whole page for visually impaired students, in English or Hindi, and reads it aloud. **[Try it](https://pagesense-theta.vercel.app)**
 
 ### [NoticeBridge](https://github.com/ontaditya-code/noticebridge)
 

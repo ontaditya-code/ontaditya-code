@@ -12,17 +12,17 @@ A network intrusion detector in Python. My first version raised far too many fal
 
 ### [PageSense](https://github.com/ontaditya-code/pagesense)
 
-A screen reader can read a textbook page, but it cannot see the diagram. PageSense describes the whole page for visually impaired students, in English or Hindi, and reads it aloud.
+A screen reader can read a textbook page, but it cannot see the diagram. PageSense describes the whole page for visually impaired students, in English or Hindi, and reads it aloud. **[Try the demo](https://ontaditya-code.github.io/pagesense/)**
 
 ### [NoticeBridge](https://github.com/ontaditya-code/noticebridge)
 
-Reads a photo of a school notice and pulls out the dates, fees and instructions. Every detail shows the sentence it came from, and anything unclear is flagged instead of guessed.
+Reads a photo of a school notice and pulls out the dates, fees and instructions. Every detail shows the sentence it came from, and anything unclear is flagged instead of guessed. **[Try it](https://ontaditya-code.github.io/noticebridge/)**
 
 ### [What if?](https://github.com/ontaditya-code/what-if)
 
-Change one thing and follow what it could cause. Sliders change the assumptions, and the effects ripple through the map.
+Change one thing and follow what it could cause. Sliders change the assumptions, and the effects ripple through the map. **[Try it](https://ontaditya-code.github.io/what-if/)**
 
-<a href="https://github.com/ontaditya-code/what-if"><img src="https://raw.githubusercontent.com/ontaditya-code/what-if/main/docs/scenario.png" alt="What if? showing a map of what could follow from a 20% rise in college tuition" width="100%"></a>
+<a href="https://ontaditya-code.github.io/what-if/"><img src="https://raw.githubusercontent.com/ontaditya-code/what-if/main/docs/scenario.png" alt="What if? showing a map of what could follow from a 20% rise in college tuition" width="100%"></a>
 
 ## What I use
 
